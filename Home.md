@@ -6,4 +6,6 @@ Welcome to the EnderalSW wiki!
 
 - [Перки и Навыки](https://github.com/Newrite/EnderalSW/wiki/%D0%9F%D0%B5%D1%80%D0%BA%D0%B8-%D0%B8-%D0%9D%D0%B0%D0%B2%D1%8B%D0%BA%D0%B8)  
 
-- [Зачарование и Эффекты](https://github.com/Newrite/EnderalSW/wiki/%D0%97%D0%B0%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%AD%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B)
+- [Зачарование и Эффекты](https://github.com/Newrite/EnderalSW/wiki/%D0%97%D0%B0%D1%87%D0%B0%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8-%D0%AD%D1%84%D1%84%D0%B5%D0%BA%D1%82%D1%8B)  
+
+[Алхимия](https://github.com/Newrite/EnderalSW/wiki/%D0%90%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F)
